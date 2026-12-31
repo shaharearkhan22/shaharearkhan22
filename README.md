@@ -1,17 +1,19 @@
-# Md Shaharear Refat
+<p align="center">
+<a href="https://shaharearkhan22.github.io"><img src="assets/banner.svg" width="100%" alt="Md Shaharear Refat. Machine learning for IPv6 network security. Master of Computing research, Multimedia University."></a>
+</p>
 
-Master of Computing research student at Multimedia University, Malaysia. I work on machine learning for IPv6 network security.
-
-**[Visit my website](https://shaharearkhan22.github.io)** · [LinkedIn](https://www.linkedin.com/in/md-shaharear-refat-9b506a273) · [Email](mailto:shaharearkhan22@gmail.com)
+<p align="center">
+<b><a href="https://shaharearkhan22.github.io">Visit my website</a></b> · <a href="https://www.linkedin.com/in/md-shaharear-refat-9b506a273">LinkedIn</a> · <a href="mailto:shaharearkhan22@gmail.com">Email</a>
+</p>
 
 ## Try it in your browser
 
-| Demo | What it shows |
-| --- | --- |
-| [Network attack simulation](https://shaharearkhan22.github.io) | One device in a network turns hostile, and its neighbors are misled |
-| [Attack, step by step](https://shaharearkhan22.github.io/research.html) | How a forged message hijacks a connection |
-| [Neural network trainer](https://shaharearkhan22.github.io/model.html) | A small network learns to separate normal and attack traffic, using simulated data |
-| [IPv6 address explorer](https://shaharearkhan22.github.io/address.html) | What the 128 bits of an address can hold |
+<p align="center">
+<a href="https://shaharearkhan22.github.io/"><img src="assets/attack.svg" width="410" alt="Network attack simulation: One device turns hostile and misleads its neighbors"></a>
+<a href="https://shaharearkhan22.github.io/research.html"><img src="assets/steps.svg" width="410" alt="Attack, step by step: How a forged message hijacks a connection"></a>
+<a href="https://shaharearkhan22.github.io/model.html"><img src="assets/model.svg" width="410" alt="Neural network trainer: Learns to spot attacks in simulated traffic"></a>
+<a href="https://shaharearkhan22.github.io/address.html"><img src="assets/ipv6.svg" width="410" alt="IPv6 address explorer: Hide your name inside an address, then decode it"></a>
+</p>
 
 ## Background
 
